@@ -4,6 +4,14 @@
  * cards and glow-on-select feedback. Scoped under .season-root so it can't
  * leak into the old league-manager UI these screens sit alongside.
  */
+/* The browser's default 8px body margin showed as a white ring around the app, and
+   with min-height: 100vh made the page scroll. */
+html,
+body {
+  margin: 0;
+  background: #0a0e12;
+}
+
 .season-root {
   --sn-bg: #0a0e12;
   --sn-bg-glow: #12232a;

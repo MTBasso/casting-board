@@ -23,6 +23,12 @@ npx tsx scripts/fetch-dex.ts   # regenerate species data + sprites (rarely)
 Pushing to `main` builds, tests, and deploys to GitHub Pages automatically
 (`.github/workflows/deploy.yml`).
 
+<p>
+  <img src="docs/screenshots/draft.png" width="32%" alt="Choosing a starter">
+  <img src="docs/screenshots/battle.png" width="32%" alt="A coach-call battle">
+  <img src="docs/screenshots/shop.png" width="32%" alt="The between-Ante shop">
+</p>
+
 ## The one architectural rule
 
 **`src/sim` is pure.** Nothing inside it imports React, touches the DOM, reads a
